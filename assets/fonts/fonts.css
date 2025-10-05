@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face{
+  font-family: "dear-font";
+  src: url(./dear.otf);
+}
+@font-face{
+  font-family: "cerotta-font";
+  src: url(./Cerotta\ Personal\ Use\ Only.ttf);
+}
+@font-face{
+  font-family: "bristle-font";
+  src: url(./Bristle\ Radiant\ DEMO\ VERSION.otf);
+}
+@font-face{
+  font-family: "moving-font";
+  src: url(./Moving.ttf);
+}
+
+@font-face{
+  font-family: "lamoric-font";
+  src: url(./Lamoric.ttf);
+}
+@font-face{
+  font-family: "pro-display-font";
+  src: url(./sf-pro-display_regular.woff2);
+}
+/* @font-face{
+  font-family: "lamoric-font";
+  src: url(./Lamoric.ttf);
+} */
